@@ -1,0 +1,281 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Kimi" version="24.8.0" type="device">
+  <diagram name="C4 Container — Умный дом" id="propdevelopment-smart-home-container">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="C4 Level 2 — контейнеры PropDevelopment после внедрения «Умного дома»" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontStyle=1;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1600" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="prop-boundary" value="PropDevelopment" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=14;fontStyle=1;fillColor=#f8fafc;strokeColor=#64748b;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="90" width="1700" height="1660" as="geometry" />
+        </mxCell>
+        <mxCell id="sales-domain" value="Домен продаж" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontSize=13;fontStyle=1;fillColor=#ffffff;strokeColor=#94a3b8;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="150" width="1000" height="650" as="geometry" />
+        </mxCell>
+        <mxCell id="tenant-domain" value="Домен ЖКУ и сервисов собственников" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontSize=13;fontStyle=1;fillColor=#ffffff;strokeColor=#94a3b8;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="830" width="1000" height="610" as="geometry" />
+        </mxCell>
+        <mxCell id="finance-domain" value="Финансы" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontSize=13;fontStyle=1;fillColor=#ffffff;strokeColor=#94a3b8;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="1380" y="150" width="580" height="450" as="geometry" />
+        </mxCell>
+        <mxCell id="data-domain" value="Данные и аналитика" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontSize=13;fontStyle=1;fillColor=#ffffff;strokeColor=#94a3b8;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="1380" y="630" width="580" height="810" as="geometry" />
+        </mxCell>
+        <mxCell id="client" value="&lt;b&gt;Клиент&lt;/b&gt;&lt;br&gt;[Person]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fillColor=#083f75;strokeColor=#06315c;fontColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="210" width="190" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="owner" value="&lt;b&gt;Собственник&lt;/b&gt;&lt;br&gt;[Person]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fillColor=#083f75;strokeColor=#06315c;fontColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="900" width="190" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="staff" value="&lt;b&gt;Менеджер / бухгалтер&lt;/b&gt;&lt;br&gt;[Person]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fillColor=#083f75;strokeColor=#06315c;fontColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="360" width="190" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="analyst" value="&lt;b&gt;Аналитик BI&lt;/b&gt;&lt;br&gt;[Person]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fillColor=#083f75;strokeColor=#06315c;fontColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="990" width="190" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sales-firewall" value="Firewall" style="rounded=1;whiteSpace=wrap;html=1;fontSize=10;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#1f2937;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="250" y="220" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tenant-firewall" value="Firewall" style="rounded=1;whiteSpace=wrap;html=1;fontSize=10;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#1f2937;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="250" y="915" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="storefront" value="Витрина продаж&lt;br&gt;[React]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="380" y="220" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="mart" value="client-mart-app&lt;br&gt;[Online deal]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="620" y="220" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="tour" value="client-tour-app&lt;br&gt;[Online tour]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="860" y="220" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="estate" value="client-mart-estate-app&lt;br&gt;[Real estate]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="220" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="crm" value="client-crm-app&lt;br&gt;[Dynamics CRM]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="380" y="370" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="mart-db" value="client-mart-db&lt;br&gt;[DB]" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;fontSize=11;boundedLbl=1;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="620" y="370" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="tour-db" value="client-tour-db&lt;br&gt;[DB]" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;fontSize=11;boundedLbl=1;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="860" y="370" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="estate-db" value="estate-db&lt;br&gt;[DB]" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;fontSize=11;boundedLbl=1;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="370" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="crm-db" value="crm-db&lt;br&gt;[MSSQL]" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;fontSize=11;boundedLbl=1;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="380" y="530" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="auth" value="auth-service-1&lt;br&gt;[Keycloak]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="620" y="530" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ad-sales" value="Active Directory&lt;br&gt;[Sales]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="860" y="530" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="kafka" value="Event broker&lt;br&gt;[Kafka]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="530" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="mobile" value="Мобильное приложение&lt;br&gt;[iOS / Android]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="380" y="900" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="tenant-core" value="tenant-core-app&lt;br&gt;[Kotlin / Spring]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="620" y="900" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="tenant-crm" value="CRM собственников&lt;br&gt;[Kotlin / Spring]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="860" y="900" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="smart-app" value="smart-home-app&lt;br&gt;[Новый backend]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#d5e8d4;strokeColor=#548235;fontColor=#1f2937;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="900" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="tenant-db" value="tenant-core-db&lt;br&gt;[PostgreSQL]" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;fontSize=11;boundedLbl=1;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="620" y="1050" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="tenant-crm-db" value="crm-tenant-db&lt;br&gt;[PostgreSQL]" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;fontSize=11;boundedLbl=1;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="860" y="1050" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="smart-db" value="smart-home-db&lt;br&gt;[PostgreSQL, новый]" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;fontSize=11;boundedLbl=1;fillColor=#d5e8d4;strokeColor=#548235;fontColor=#1f2937;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="1050" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ad-tenant" value="Active Directory&lt;br&gt;[Tenant]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="380" y="1200" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="smart-gateway" value="smart-home-gateway&lt;br&gt;[API Gateway, новый]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#d5e8d4;strokeColor=#548235;fontColor=#1f2937;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="1200" width="240" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="accountant" value="accountant-service-1&lt;br&gt;[Finance]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1420" y="230" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="accountant-db" value="accountant-db&lt;br&gt;[DB]" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;fontSize=11;boundedLbl=1;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1420" y="390" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ad-finance" value="Active Directory&lt;br&gt;[Finance]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1700" y="230" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="dwh" value="DWH&lt;br&gt;[Greenplum]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1420" y="710" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="cdc" value="CDC / ETL&lt;br&gt;[Data ingestion]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1700" y="710" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" value="DWH storage&lt;br&gt;[S3]" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;fontSize=11;boundedLbl=1;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1420" y="870" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="bi" value="BI и отчётность&lt;br&gt;[Analytics]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#23a2d9;strokeColor=#0e7dad;fontColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1420" y="1030" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="government" value="&lt;b&gt;Госорганы&lt;/b&gt;&lt;br&gt;[External System]&lt;br&gt;Регистрация сделок" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fillColor=#8c8496;strokeColor=#736782;fontColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="2070" y="180" width="250" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="payment" value="&lt;b&gt;Платёжная система&lt;/b&gt;&lt;br&gt;[External System]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fillColor=#8c8496;strokeColor=#736782;fontColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="2070" y="360" width="250" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="utility" value="&lt;b&gt;Поставщик ЖКХ&lt;/b&gt;&lt;br&gt;[External System]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fillColor=#8c8496;strokeColor=#736782;fontColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="2070" y="540" width="250" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="partner" value="&lt;b&gt;Платформа «Умный дом»&lt;/b&gt;&lt;br&gt;[External System]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fillColor=#8c8496;strokeColor=#736782;fontColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="2070" y="780" width="250" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="intercom" value="&lt;b&gt;Домофон&lt;/b&gt;&lt;br&gt;[Device]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fillColor=#4b5563;strokeColor=#374151;fontColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="2070" y="1030" width="250" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="barrier" value="&lt;b&gt;Шлагбаум&lt;/b&gt;&lt;br&gt;[Device]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fillColor=#4b5563;strokeColor=#374151;fontColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="2070" y="1170" width="250" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-0-client-fw" value="HTTPS" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="client" target="sales-firewall">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1-fw-store" value="HTTPS" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="sales-firewall" target="storefront">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2-owner-fw" value="HTTPS" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="owner" target="tenant-firewall">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3-fw-mobile" value="HTTPS" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="tenant-firewall" target="mobile">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4-staff-crm" value="Работа с клиентами" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="staff" target="crm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5-staff-accountant" value="Финансовый учёт" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="staff" target="accountant">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-6-analyst-bi" value="Отчёты" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="analyst" target="bi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-7-store-mart" value="Бронирование / сделка&lt;br&gt;[REST]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="storefront" target="mart">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-8-store-auth" value="OIDC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="storefront" target="auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-9-mart-crm" value="Карточка клиента&lt;br&gt;[REST]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="mart" target="crm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-10-mart-estate" value="Объекты&lt;br&gt;[REST]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="mart" target="estate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-11-mart-government" value="Регистрация&lt;br&gt;[СМЭВ / SOAP]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="mart" target="government">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-12-mart-db-edge" value="JDBC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="mart" target="mart-db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-13-tour-db-edge" value="JDBC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="tour" target="tour-db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-14-estate-db-edge" value="JDBC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="estate" target="estate-db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-15-crm-db-edge" value="JDBC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="crm" target="crm-db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-16-crm-ad" value="Аутентификация" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="crm" target="ad-sales">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-17-estate-kafka" value="Каталог / события" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="estate" target="kafka">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-18-mobile-core" value="ЖКУ&lt;br&gt;[REST / WS]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="mobile" target="tenant-core">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-19-mobile-smart" value="Умный дом&lt;br&gt;[REST / OIDC]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#548235;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="mobile" target="smart-app">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-20-core-db" value="JDBC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="tenant-core" target="tenant-db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-21-core-crm" value="Данные собственника" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="tenant-core" target="tenant-crm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-22-crm-tenant-db-edge" value="JDBC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="tenant-crm" target="tenant-crm-db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-23-tenant-crm-ad" value="Аутентификация" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="tenant-crm" target="ad-tenant">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-24-core-payment" value="Оплата&lt;br&gt;[HTTPS]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="tenant-core" target="payment">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-25-core-utility" value="Начисления&lt;br&gt;[HTTPS]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="tenant-core" target="utility">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-26-smart-core" value="Проверка жильца и квартиры" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#548235;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="smart-app" target="tenant-core">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-27-smart-db-edge" value="Права, согласия, события" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#548235;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="smart-app" target="smart-db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-28-smart-gateway-edge" value="Команды / синхронизация" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#548235;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="smart-app" target="smart-gateway">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-29-gateway-partner" value="REST&lt;br&gt;[OAuth 2.0 + mTLS]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#548235;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="smart-gateway" target="partner">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-30-partner-gateway" value="Webhook&lt;br&gt;[подпись]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#548235;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=1;" edge="1" parent="1" source="partner" target="smart-gateway">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-31-partner-media" value="Видеозвонок&lt;br&gt;[WebRTC, ephemeral token]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#548235;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=1;" edge="1" parent="1" source="partner" target="mobile">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-32-partner-intercom" value="Управление" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#548235;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="partner" target="intercom">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-33-partner-barrier" value="Управление" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#548235;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="partner" target="barrier">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-34-accountant-db-edge" value="JDBC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="accountant" target="accountant-db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-35-accountant-ad" value="Аутентификация" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="accountant" target="ad-finance">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-36-kafka-cdc" value="Поток событий" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="kafka" target="cdc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-37-tenant-cdc" value="CDC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="tenant-db" target="cdc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-38-finance-cdc" value="CDC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="accountant-db" target="cdc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-39-cdc-dwh" value="Загрузка" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="cdc" target="dwh">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-40-dwh-s3" value="Хранение" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="dwh" target="s3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-41-bi-dwh" value="SQL" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#64748b;fontSize=11;fontColor=#374151;labelBackgroundColor=#ffffff;dashed=0;" edge="1" parent="1" source="bi" target="dwh">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="&lt;b&gt;Новые контейнеры выделены зелёным.&lt;/b&gt; smart-home-app реализует авторизацию по привязке жильца к квартире и устройству; smart-home-db хранит права, согласия и журнал, но не биометрические шаблоны; smart-home-gateway — единственная точка обмена с партнёром." style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;align=left;spacingLeft=8;fillColor=#f9fafb;strokeColor=#9ca3af;" vertex="1" parent="1">
+          <mxGeometry x="340" y="1510" width="1600" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="Внешние устройства подключены только к платформе партнёра. Прямой доступ мобильного приложения к API управления партнёра и устройствам запрещён; видеозвонок выполняется через отдельный WebRTC-сеанс с короткоживущим токеном." style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;align=left;spacingLeft=8;fillColor=#f9fafb;strokeColor=#9ca3af;" vertex="1" parent="1">
+          <mxGeometry x="340" y="1630" width="1600" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
